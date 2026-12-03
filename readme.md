@@ -1,4 +1,5 @@
 # 🚦 Arduino Smart Traffic Light
+![Arduino Smart Traffic Light](prototype.png)
 
 Interactive pedestrian traffic light developed with Arduino UNO R3.
 
