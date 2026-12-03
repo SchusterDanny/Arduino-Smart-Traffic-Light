@@ -1,6 +1,6 @@
 # 🚦 Arduino Smart Traffic Light
 
-![Arduino Smart Traffic Light](prototype.png)
+![Arduino Smart Traffic Light](img/prototype.png)
 
 **Interactive Pedestrian Traffic Light | Arduino UNO R3**
 
@@ -60,7 +60,7 @@ The project explores tangible interaction by connecting physical user actions wi
 
 The electronic circuit was assembled using Arduino UNO R3 and a breadboard.
 
-**Tinkercad Simulation:** [View Circuit](imagenTinker.png)
+**Tinkercad Simulation:** [View Circuit](img/imagenTinker.png)
 
 ## 7. Source Code
 
@@ -133,7 +133,7 @@ El proyecto explora la interacción tangible conectando las acciones físicas de
 
 El circuito electrónico se ha montado utilizando Arduino UNO R3 y una protoboard.
 
-**Simulación en Tinkercad:** [Ver circuito](imagenTinker.png)
+**Simulación en Tinkercad:** [Ver circuito](img/imagenTinker.png)
 
 ## 7. Código fuente
 
