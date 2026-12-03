@@ -10,7 +10,7 @@ Developed as part of the Digital Interaction and Multimedia degree (PEC2).
 
 ---
 
-# 🇬🇧 English
+# English
 
 ## 1. Project Overview
 
@@ -60,8 +60,6 @@ The project explores tangible interaction by connecting physical user actions wi
 
 The electronic circuit was assembled using Arduino UNO R3 and a breadboard.
 
-![Circuit Diagram](circuit-diagram.png)
-
 **Tinkercad Simulation:** [View Circuit](imagenTinker.png)
 
 ## 7. Source Code
@@ -85,7 +83,7 @@ The complete project documentation, including the development process and techni
 
 ---
 
-# 🇪🇸 Español
+# Español
 
 ## 1. Descripción del proyecto
 
@@ -134,8 +132,6 @@ El proyecto explora la interacción tangible conectando las acciones físicas de
 ## 6. Esquema del circuito
 
 El circuito electrónico se ha montado utilizando Arduino UNO R3 y una protoboard.
-
-![Esquema del circuito](circuit-diagram.png)
 
 **Simulación en Tinkercad:** [Ver circuito](imagenTinker.png)
 
